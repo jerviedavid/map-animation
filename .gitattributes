@@ -1,0 +1,7 @@
+assets/tools/chatterbox-env/models--ResembleAI--chatterbox/snapshots/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18/s3gen.safetensors filter=lfs diff=lfs merge=lfs -text
+assets/tools/chatterbox-env/models--ResembleAI--chatterbox/snapshots/5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18/t3_cfg.safetensors filter=lfs diff=lfs merge=lfs -text
+how-america-got-50-states.mp4 filter=lfs diff=lfs merge=lfs -text
+assets/tools/chatterbox-env/Lib/site-packages/ctranslate2/ctranslate2.dll filter=lfs diff=lfs merge=lfs -text
+assets/tools/chatterbox-env/Lib/site-packages/llvmlite/binding/llvmlite.dll filter=lfs diff=lfs merge=lfs -text
+assets/tools/chatterbox-env/Lib/site-packages/torch/lib/dnnl.lib filter=lfs diff=lfs merge=lfs -text
+assets/tools/chatterbox-env/Lib/site-packages/torch/lib/torch_cpu.dll filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,714 @@
+{
+  "title": "How America Got to 50 States — animated",
+  "socialMedia": {
+    "reels": {
+      "caption": "How did 13 states become 50? Follow the map from the original states to Alaska and Hawaii, both admitted in 1959. Which state's story should we map next?\n\n#USHistory #Geography #MapAnimation #HistoryReels"
+    },
+    "tiktok": {
+      "caption": "The last two states joined in the same year. Here's how the U.S. went from 13 to 50. Which state's history should we cover next?\n\n#USHistory #Geography #MapTok #HistoryTok"
+    },
+    "youtube": {
+      "title": "How Did America Get 50 States?",
+      "description": "How did the United States grow from 13 states to 50? Follow the map from the original states to Alaska and Hawaii, both admitted in 1959.\n\nIndigenous nations already lived on these lands; U.S. expansion brought displacement and conflict. Historical states are shown using modern outlines for illustration.\n\nSource: https://www.congress.gov/crs_external_products/R/HTML/R47747.web.html\n\n#USHistory #Geography #Shorts"
+    }
+  },
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "projection": "equirect",
+  "basemap": {
+    "style": "satellite"
+  },
+  "sfxVolume": 0.18,
+  "shots": [
+    {
+      "start": 0,
+      "end": 4.346,
+      "fadeIn": 0.3,
+      "cam": {
+        "from": {
+          "lon": -110,
+          "lat": 38,
+          "span": 110
+        },
+        "to": {
+          "lon": -98,
+          "lat": 39,
+          "span": 65
+        }
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "all": true,
+          "style": "tint",
+          "t0": 0.121
+        },
+        {
+          "type": "title",
+          "text": "HOW DID AMERICA\nGET 50 STATES?",
+          "x": 540,
+          "y": 550,
+          "size": 72,
+          "t0": 0.362,
+          "typewriter": true
+        },
+        {
+          "type": "caption",
+          "text": "From *13* states to *50*?",
+          "t0": 0.483
+        }
+      ]
+    },
+    {
+      "start": 4.346,
+      "end": 9.669,
+      "cam": {
+        "from": {
+          "lon": -98,
+          "lat": 39,
+          "span": 65
+        },
+        "to": {
+          "lon": -76,
+          "lat": 39,
+          "span": 35
+        },
+        "dur": 2.283
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Connecticut",
+            "Delaware",
+            "Georgia",
+            "Maryland",
+            "Massachusetts",
+            "New Hampshire",
+            "New Jersey",
+            "New York",
+            "North Carolina",
+            "Pennsylvania",
+            "Rhode Island",
+            "South Carolina",
+            "Virginia"
+          ],
+          "style": "solid",
+          "t0": 0.114,
+          "reveal": "wipeDown",
+          "dur": 1.2
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 550,
+          "text": "13 ORIGINAL STATES",
+          "size": 68,
+          "t0": 0.229
+        },
+        {
+          "type": "caption",
+          "text": "The original *13* states",
+          "t0": 0.114,
+          "t1": 2.283
+        },
+        {
+          "type": "caption",
+          "text": "Declared independence in *1776*",
+          "t0": 2.378
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 1700,
+          "text": "Modern state outlines",
+          "size": 25,
+          "t0": 0.2
+        }
+      ]
+    },
+    {
+      "start": 9.669,
+      "end": 12.328,
+      "cam": {
+        "lon": -76,
+        "lat": 39,
+        "span": 35
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Connecticut",
+            "Delaware",
+            "Georgia",
+            "Maryland",
+            "Massachusetts",
+            "New Hampshire",
+            "New Jersey",
+            "New York",
+            "North Carolina",
+            "Pennsylvania",
+            "Rhode Island",
+            "South Carolina",
+            "Virginia"
+          ],
+          "style": "solid",
+          "t0": 0
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 550,
+          "text": "THE ORIGINAL UNION",
+          "size": 64,
+          "t0": 0.095
+        },
+        {
+          "type": "caption",
+          "text": "formed a *union*",
+          "t0": 0.095
+        }
+      ]
+    },
+    {
+      "start": 12.328,
+      "end": 16.23,
+      "cam": {
+        "from": {
+          "lon": -76,
+          "lat": 39,
+          "span": 35
+        },
+        "to": {
+          "lon": -72.7,
+          "lat": 44,
+          "span": 13
+        },
+        "dur": 1.95
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Vermont"
+          ],
+          "style": "glow",
+          "t0": 1.3
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "VERMONT",
+          "size": 72,
+          "t0": 1.3
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 680,
+          "text": "14  |  1791",
+          "size": 76,
+          "t0": 1.393
+        },
+        {
+          "type": "caption",
+          "text": "*Vermont* became state number 14",
+          "t0": 1.207
+        }
+      ]
+    },
+    {
+      "start": 16.23,
+      "end": 20.694,
+      "cam": {
+        "from": {
+          "lon": -72.7,
+          "lat": 44,
+          "span": 13
+        },
+        "to": {
+          "lon": -98,
+          "lat": 39,
+          "span": 65
+        },
+        "dur": 2.973
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Connecticut",
+            "Delaware",
+            "Georgia",
+            "Maryland",
+            "Massachusetts",
+            "New Hampshire",
+            "New Jersey",
+            "New York",
+            "North Carolina",
+            "Pennsylvania",
+            "Rhode Island",
+            "South Carolina",
+            "Virginia",
+            "Vermont"
+          ],
+          "style": "solid",
+          "t0": 0
+        },
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Kentucky",
+            "Tennessee",
+            "Ohio",
+            "Louisiana",
+            "Indiana",
+            "Mississippi",
+            "Illinois",
+            "Alabama",
+            "Maine",
+            "Missouri",
+            "Arkansas",
+            "Michigan",
+            "Florida",
+            "Texas",
+            "Iowa",
+            "Wisconsin"
+          ],
+          "style": "solid",
+          "reveal": "wipe",
+          "dur": 1.982,
+          "t0": 0.495
+        },
+        {
+          "type": "caption",
+          "text": "Congress admitted *more states*",
+          "t0": 0.495
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 1700,
+          "text": "Modern state outlines",
+          "size": 25,
+          "t0": 0.2
+        }
+      ]
+    },
+    {
+      "start": 20.694,
+      "end": 25.274,
+      "cam": {
+        "from": {
+          "lon": -98,
+          "lat": 39,
+          "span": 65
+        },
+        "to": {
+          "lon": -103,
+          "lat": 39,
+          "span": 75
+        },
+        "dur": 3.122
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "countries",
+          "names": [
+            "United States of America"
+          ],
+          "style": "tint",
+          "t0": 0
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "THIS LAND WAS\nNOT EMPTY",
+          "size": 72,
+          "t0": 0.104
+        },
+        {
+          "type": "caption",
+          "text": "*Indigenous nations* already lived here",
+          "t0": 1.665
+        }
+      ]
+    },
+    {
+      "start": 25.274,
+      "end": 27.769,
+      "cam": {
+        "lon": -102,
+        "lat": 39,
+        "span": 75
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "countries",
+          "names": [
+            "United States of America"
+          ],
+          "style": "tint",
+          "t0": 0
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 610,
+          "text": "DISPLACEMENT\nAND CONFLICT",
+          "size": 68,
+          "t0": 0.104
+        },
+        {
+          "type": "caption",
+          "text": "Expansion brought *displacement* and conflict",
+          "t0": 0.104
+        }
+      ]
+    },
+    {
+      "start": 27.769,
+      "end": 32.651,
+      "cam": {
+        "from": {
+          "lon": -102,
+          "lat": 39,
+          "span": 75
+        },
+        "to": {
+          "lon": -119.5,
+          "lat": 37,
+          "span": 23
+        },
+        "dur": 1.952
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "California"
+          ],
+          "style": "glow",
+          "t0": 1.171
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "CALIFORNIA",
+          "size": 72,
+          "t0": 1.171
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 680,
+          "text": "31  |  1850",
+          "size": 76,
+          "t0": 1.269
+        },
+        {
+          "type": "caption",
+          "text": "*California* brought the count to 31",
+          "t0": 1.171
+        }
+      ]
+    },
+    {
+      "start": 32.651,
+      "end": 39.988,
+      "cam": {
+        "from": {
+          "lon": -119.5,
+          "lat": 37,
+          "span": 23
+        },
+        "to": {
+          "lon": -111.8,
+          "lat": 34.3,
+          "span": 20
+        },
+        "dur": 2.067
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Arizona"
+          ],
+          "style": "glow",
+          "t0": 2.067
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "ARIZONA",
+          "size": 72,
+          "t0": 2.067
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 680,
+          "text": "48  |  1912",
+          "size": 76,
+          "t0": 2.17
+        },
+        {
+          "type": "caption",
+          "text": "*Arizona* became number 48",
+          "t0": 2.067,
+          "t1": 4.34
+        },
+        {
+          "type": "caption",
+          "text": "Completing the *contiguous 48*",
+          "t0": 4.444
+        }
+      ]
+    },
+    {
+      "start": 39.988,
+      "end": 43.514,
+      "cam": {
+        "from": {
+          "lon": -111.8,
+          "lat": 34.3,
+          "span": 20
+        },
+        "to": {
+          "lon": -151,
+          "lat": 64,
+          "span": 48
+        },
+        "dur": 2.53
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Alaska"
+          ],
+          "style": "glow",
+          "t0": 2.17
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "ALASKA",
+          "size": 78,
+          "t0": 2.26
+        },
+        {
+          "type": "caption",
+          "text": "Look farther northwest: *Alaska*",
+          "t0": 0.097
+        }
+      ]
+    },
+    {
+      "start": 43.514,
+      "end": 47.73,
+      "cam": {
+        "lon": -151,
+        "lat": 64,
+        "span": 48
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Alaska"
+          ],
+          "style": "glow",
+          "t0": 0
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "ALASKA",
+          "size": 78,
+          "t0": 0
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 680,
+          "text": "49  |  JAN 1959",
+          "size": 68,
+          "t0": 0.375
+        },
+        {
+          "type": "caption",
+          "text": "State *49* in January 1959",
+          "t0": 0.281
+        }
+      ]
+    },
+    {
+      "start": 47.73,
+      "end": 51.242,
+      "cam": {
+        "from": {
+          "lon": -151,
+          "lat": 64,
+          "span": 55
+        },
+        "to": {
+          "lon": -157,
+          "lat": 21,
+          "span": 12
+        },
+        "dur": 1.949
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Hawaii"
+          ],
+          "style": "glow",
+          "t0": 1.267
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "HAWAII",
+          "size": 78,
+          "t0": 1.267
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 680,
+          "text": "50  |  AUG 1959",
+          "size": 68,
+          "t0": 1.365
+        },
+        {
+          "type": "caption",
+          "text": "*Hawaii* joined months later",
+          "t0": 1.267
+        }
+      ],
+      "flash": true
+    },
+    {
+      "start": 51.242,
+      "end": 57.19,
+      "cam": {
+        "from": {
+          "lon": -157,
+          "lat": 21,
+          "span": 12
+        },
+        "to": {
+          "lon": -127,
+          "lat": 39,
+          "span": 115
+        },
+        "dur": 3.288
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "all": true,
+          "style": "tint",
+          "t0": 0
+        },
+        {
+          "type": "number",
+          "x": 540,
+          "y": 570,
+          "text": "13  TO  50",
+          "size": 90,
+          "t0": 0.308
+        },
+        {
+          "type": "caption",
+          "text": "The map didn't appear *all at once*",
+          "t0": 0.205,
+          "t1": 3.391
+        },
+        {
+          "type": "caption",
+          "text": "More than *180 years*",
+          "t0": 3.493
+        }
+      ]
+    },
+    {
+      "start": 57.19,
+      "end": 61.76,
+      "fadeOut": 0.5,
+      "cam": {
+        "lon": -127,
+        "lat": 39,
+        "span": 115
+      },
+      "elements": [
+        {
+          "type": "region",
+          "set": "states",
+          "all": true,
+          "style": "tint",
+          "t0": 0
+        },
+        {
+          "type": "region",
+          "set": "states",
+          "names": [
+            "Alaska",
+            "Hawaii"
+          ],
+          "style": "solid",
+          "t0": 0.107
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 560,
+          "text": "50 STATES",
+          "size": 88,
+          "t0": 0.214
+        },
+        {
+          "type": "caption",
+          "text": "The last *two* aren't connected to the rest",
+          "t0": 0.214
+        },
+        {
+          "type": "label",
+          "x": 540,
+          "y": 1650,
+          "text": "Historical states shown with modern borders",
+          "size": 26,
+          "t0": 0.214
+        }
+      ]
+    }
+  ],
+  "audio": "statehood-chatterbox-narration.wav"
+}
